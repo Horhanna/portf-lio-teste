@@ -1,0 +1,678 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ferreira Costa — Novo SAC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <style data-stitch-css-vh="c598d93333cb3a9e===
+    :root {
+      --color-bg-hero: #F2F0E7;
+      --color-bg-context: #FFFFFF;
+      --color-bg-concept: #F47F60;
+      --color-text-primary: #000000;
+      --color-text-accent: #F47F60;
+
+      --font-sans: &#39;Roboto&#39;, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif;
+
+      --gutter-x: clamp(1.5rem, 4.8vw, 5rem);
+      --section-pad-y: clamp(4.5rem, 10vh, 7.5rem);
+      --col-gap: clamp(1.75rem, 4vw, 4.5rem);
+      --transition-reveal: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--color-text-primary);
+      background-color: var(--color-bg-hero);
+      line-height: 1.4;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      padding-inline: var(--gutter-x);
+    }
+
+    /* ==========================================================================
+       Seção 01 — Hero / Apresentação
+       ========================================================================== */
+    .section-hero {
+      background-color: var(--color-bg-hero);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-block: var(--section-pad-y);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 38.5fr 61.5fr;
+      align-items: center;
+      gap: var(--col-gap);
+      width: 100%;
+    }
+
+    .hero-brand {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .hero-client {
+      font-size: clamp(1.05rem, 1.55vw, 1.65rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+      line-height: 1.2;
+    }
+
+    .hero-project {
+      font-size: clamp(2.4rem, 4.3vw, 4.5rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+      margin-top: 0.35rem;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .hero-headline {
+      font-size: clamp(2.25rem, 5vw, 5.2rem);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      max-width: 16.5ch;
+    }
+
+    .hero-disciplines {
+      font-size: clamp(0.95rem, 1.45vw, 1.55rem);
+      font-weight: 400;
+      line-height: 1.45;
+      margin-top: clamp(1.5rem, 2.5vw, 2.5rem);
+    }
+
+    /* ==========================================================================
+       Seção 02 — Contexto e problema
+       ========================================================================== */
+    .section-context {
+      background-color: var(--color-bg-context);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-block: var(--section-pad-y);
+    }
+
+    .context-stack {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(4.5rem, 13vw, 13.5rem);
+      width: 100%;
+    }
+
+    .context-block {
+      display: grid;
+      grid-template-columns: 38.5fr 61.5fr;
+      align-items: baseline;
+      gap: var(--col-gap);
+    }
+
+    .section-label {
+      font-size: clamp(1rem, 1.45vw, 1.5rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.015em;
+      color: var(--color-text-accent);
+      line-height: 1.25;
+    }
+
+    .context-body {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .context-title {
+      font-size: clamp(1.5rem, 2.15vw, 2.25rem);
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+
+    .context-description {
+      font-size: clamp(1.05rem, 1.48vw, 1.55rem);
+      font-weight: 400;
+      line-height: 1.42;
+      margin-top: clamp(1.25rem, 2.2vw, 2.25rem);
+      max-width: 40ch;
+    }
+
+    .problem-block {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .problem-title {
+      font-size: clamp(1.5rem, 2.35vw, 2.45rem);
+      font-weight: 700;
+      line-height: 1.24;
+      letter-spacing: -0.015em;
+      margin-top: clamp(1rem, 1.6vw, 1.75rem);
+      max-width: 58ch;
+    }
+
+    /* ==========================================================================
+       Seção 03 — Conceito / Direcionamento
+       ========================================================================== */
+    .section-concept {
+      background-color: var(--color-bg-concept);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-block: var(--section-pad-y);
+    }
+
+    .concept-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+    }
+
+    .concept-title {
+      font-size: clamp(2.35rem, 5.5vw, 5.75rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      max-width: 1320px;
+    }
+
+    .concept-subtitle {
+      font-size: clamp(1.05rem, 1.5vw, 1.55rem);
+      font-weight: 400;
+      line-height: 1.45;
+      margin-top: clamp(1.5rem, 2.6vw, 2.75rem);
+    }
+
+    /* ==========================================================================
+       Transição discreta de estado na rolagem
+       ========================================================================== */
+    [data-reveal] {
+      transition: var(--transition-reveal);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      [data-reveal] {
+        transition: none;
+      }
+    }
+
+    /* ==========================================================================
+       Responsividade — Tablet
+       ========================================================================== */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .context-block {
+        grid-template-columns: 34fr 66fr;
+      }
+
+      .section-hero,
+      .section-context,
+      .section-concept {
+        min-height: auto;
+        padding-block: clamp(5rem, 12vh, 8rem);
+      }
+
+      .context-stack {
+        gap: clamp(4rem, 10vw, 7rem);
+      }
+
+      .concept-title {
+        max-width: 18ch;
+      }
+    }
+
+    /* ==========================================================================
+       Responsividade — Mobile
+       ========================================================================== */
+    @media (max-width: 767px) {
+      .hero-grid,
+      .context-block {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .context-block {
+        gap: 1rem;
+      }
+
+      .section-hero,
+      .section-context,
+      .section-concept {
+        min-height: 100svh;
+        padding-block: 4.5rem;
+      }
+
+      .hero-headline {
+        max-width: 100%;
+      }
+
+      .context-description,
+      .problem-title,
+      .concept-title {
+        max-width: 100%;
+      }
+
+      .context-stack {
+        gap: 4.5rem;
+      }
+    }
+  ">
+    :root {
+      --color-bg-hero: #F2F0E7;
+      --color-bg-context: #FFFFFF;
+      --color-bg-concept: #F47F60;
+      --color-text-primary: #000000;
+      --color-text-accent: #F47F60;
+
+      --font-sans: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+
+      --gutter-x: clamp(1.5rem, 4.8vw, 5rem);
+      --section-pad-y: clamp(4.5rem, 102px, 7.5rem);
+      --col-gap: clamp(1.75rem, 4vw, 4.5rem);
+      --transition-reveal: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--color-text-primary);
+      background-color: var(--color-bg-hero);
+      line-height: 1.4;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      padding-inline: var(--gutter-x);
+    }
+
+    /* ==========================================================================
+       Seção 01 — Hero / Apresentação
+       ========================================================================== */
+    .section-hero {
+      background-color: var(--color-bg-hero);
+      min-height: 1024px;
+      display: flex;
+      align-items: center;
+      padding-block: var(--section-pad-y);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 38.5fr 61.5fr;
+      align-items: center;
+      gap: var(--col-gap);
+      width: 100%;
+    }
+
+    .hero-brand {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .hero-client {
+      font-size: clamp(1.05rem, 1.55vw, 1.65rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+      line-height: 1.2;
+    }
+
+    .hero-project {
+      font-size: clamp(2.4rem, 4.3vw, 4.5rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+      margin-top: 0.35rem;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .hero-headline {
+      font-size: clamp(2.25rem, 5vw, 5.2rem);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      max-width: 16.5ch;
+    }
+
+    .hero-disciplines {
+      font-size: clamp(0.95rem, 1.45vw, 1.55rem);
+      font-weight: 400;
+      line-height: 1.45;
+      margin-top: clamp(1.5rem, 2.5vw, 2.5rem);
+    }
+
+    /* ==========================================================================
+       Seção 02 — Contexto e problema
+       ========================================================================== */
+    .section-context {
+      background-color: var(--color-bg-context);
+      min-height: 1024px;
+      display: flex;
+      align-items: center;
+      padding-block: var(--section-pad-y);
+    }
+
+    .context-stack {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(4.5rem, 13vw, 13.5rem);
+      width: 100%;
+    }
+
+    .context-block {
+      display: grid;
+      grid-template-columns: 38.5fr 61.5fr;
+      align-items: baseline;
+      gap: var(--col-gap);
+    }
+
+    .section-label {
+      font-size: clamp(1rem, 1.45vw, 1.5rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.015em;
+      color: var(--color-text-accent);
+      line-height: 1.25;
+    }
+
+    .context-body {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .context-title {
+      font-size: clamp(1.5rem, 2.15vw, 2.25rem);
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+
+    .context-description {
+      font-size: clamp(1.05rem, 1.48vw, 1.55rem);
+      font-weight: 400;
+      line-height: 1.42;
+      margin-top: clamp(1.25rem, 2.2vw, 2.25rem);
+      max-width: 40ch;
+    }
+
+    .problem-block {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .problem-title {
+      font-size: clamp(1.5rem, 2.35vw, 2.45rem);
+      font-weight: 700;
+      line-height: 1.24;
+      letter-spacing: -0.015em;
+      margin-top: clamp(1rem, 1.6vw, 1.75rem);
+      max-width: 58ch;
+    }
+
+    /* ==========================================================================
+       Seção 03 — Conceito / Direcionamento
+       ========================================================================== */
+    .section-concept {
+      background-color: var(--color-bg-concept);
+      min-height: 1024px;
+      display: flex;
+      align-items: center;
+      padding-block: var(--section-pad-y);
+    }
+
+    .concept-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+    }
+
+    .concept-title {
+      font-size: clamp(2.35rem, 5.5vw, 5.75rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      max-width: 1320px;
+    }
+
+    .concept-subtitle {
+      font-size: clamp(1.05rem, 1.5vw, 1.55rem);
+      font-weight: 400;
+      line-height: 1.45;
+      margin-top: clamp(1.5rem, 2.6vw, 2.75rem);
+    }
+
+    /* ==========================================================================
+       Transição discreta de estado na rolagem
+       ========================================================================== */
+    [data-reveal] {
+      transition: var(--transition-reveal);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      [data-reveal] {
+        transition: none;
+      }
+    }
+
+    /* ==========================================================================
+       Responsividade — Tablet
+       ========================================================================== */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .context-block {
+        grid-template-columns: 34fr 66fr;
+      }
+
+      .section-hero,
+      .section-context,
+      .section-concept {
+        min-height: auto;
+        padding-block: clamp(5rem, 122px, 8rem);
+      }
+
+      .context-stack {
+        gap: clamp(4rem, 10vw, 7rem);
+      }
+
+      .concept-title {
+        max-width: 18ch;
+      }
+    }
+
+    /* ==========================================================================
+       Responsividade — Mobile
+       ========================================================================== */
+    @media (max-width: 767px) {
+      .hero-grid,
+      .context-block {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .context-block {
+        gap: 1rem;
+      }
+
+      .section-hero,
+      .section-context,
+      .section-concept {
+        min-height: 1024px;
+        padding-block: 4.5rem;
+      }
+
+      .hero-headline {
+        max-width: 100%;
+      }
+
+      .context-description,
+      .problem-title,
+      .concept-title {
+        max-width: 100%;
+      }
+
+      .context-stack {
+        gap: 4.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- Seção 01 — Hero / Apresentação -->
+    <section class="section-hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-grid" data-reveal>
+          <div class="hero-brand">
+            <p class="hero-client">FERREIRA COSTA</p>
+            <p class="hero-project">NOVO SAC</p>
+          </div>
+          <div class="hero-content">
+            <h1 id="hero-title" class="hero-headline">
+              Uma experiência de atendimento que conecta o físico ao digital.
+            </h1>
+            <p class="hero-disciplines">
+              Product Discovery · UX Strategy · Service Design · UI · UX · IA
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 02 — Contexto e problema -->
+    <section class="section-context" aria-labelledby="context-heading">
+      <div class="container">
+        <div class="context-stack">
+          <article class="context-block" data-reveal>
+            <p class="section-label">01 — CONTEXTO</p>
+            <div class="context-body">
+              <h2 id="context-heading" class="context-title">
+                Conectar vários canais de atendimento
+              </h2>
+              <p class="context-description">
+                A central de atendimento já existia, mas apresentava problemas de usabilidade e dependência de colaboradores para orientar os clientes.
+              </p>
+            </div>
+          </article>
+
+          <article class="problem-block" data-reveal>
+            <p class="section-label">O PROBLEMA</p>
+            <h2 class="problem-title">
+              Como tornar o atendimento mais acessível, intuitivo e resolutivo, considerando os diferentes contextos de uso?
+            </h2>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 03 — Conceito / Direcionamento -->
+    <section class="section-concept" aria-labelledby="concept-heading">
+      <div class="container">
+        <div class="concept-content" data-reveal>
+          <h2 id="concept-heading" class="concept-title">
+            O atendimento não precisava estar limitado a um único equipamento.
+          </h2>
+          <p class="concept-subtitle">
+            A experiência precisava acompanhar o cliente entre a loja física e os canais digitais.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const revealTargets = document.querySelectorAll('[data-reveal]');
+      if (!revealTargets.length) return;
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        revealTargets.forEach((el) => el.classList.add('is-visible'));
+        return;
+      }
+
+      const observer = new IntersectionObserver(
+        (entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        },
+        {
+          threshold: 0.12,
+          rootMargin: '0px 0px -4% 0px'
+        }
+      );
+
+      revealTargets.forEach((el) => observer.observe(el));
+    })();
+  </script>
+
+
+</body></html>
